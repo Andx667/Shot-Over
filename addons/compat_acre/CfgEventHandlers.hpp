@@ -7,7 +7,7 @@ class Extended_PreInit_EventHandlers {
 class Extended_InitPost_EventHandlers {
     class shto_vn_prop_prc77_01 {
         class ADDON {
-            serverInit = QUOTE(_this call FUNC(initRacks));
+            serverInit = QUOTE(call FUNC(initRacks));
         };
     };
 };

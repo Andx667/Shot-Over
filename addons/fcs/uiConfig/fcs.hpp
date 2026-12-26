@@ -17,9 +17,9 @@
 class shto_calculator {
     idd = 20001;
     movingEnable = 1;
-    onLoad = QUOTE(_this call FUNC(initDialog));
+    onLoad = QUOTE(call FUNC(initDialog));
     onUnload = QUOTE([_this select 0] call FUNC(saveView); call FUNC(openMinimized));
-    onKeyUp = QUOTE(_this call FUNC(dialogKeyUp));
+    onKeyUp = QUOTE(call FUNC(dialogKeyUp));
     class Controls {
         ////////////////////////////////////////////////////////
         // GUI EDITOR OUTPUT START (by Yax, v1.063, #Corono)

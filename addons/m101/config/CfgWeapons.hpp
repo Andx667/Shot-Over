@@ -26,7 +26,7 @@ class CfgWeapons {
         };
         class EventHandlers {
             class shot_over_fired {
-                fired = QUOTE(_this call FUNC(fired));
+                fired = QUOTE(call FUNC(fired));
             };
         };
     };

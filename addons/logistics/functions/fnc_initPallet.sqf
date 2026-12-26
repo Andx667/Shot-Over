@@ -24,9 +24,7 @@ params [["_pallet", objNull, [objNull]], ["_crateCount", -1, [0]]];
 
 if (!isServer || {isNull _pallet}) exitWith {};
 
-{
-    deleteVehicle _x;
-} forEach (_pallet getVariable [CRATE_LIST_VAR, []]);
+deleteVehicle (_pallet getVariable [CRATE_LIST_VAR, []]);
 
 private _config = configOf _pallet;
 if (_crateCount < 0) then {
